@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# logs
+logs
+*.log
+
+# temporary files
+tmp/
+temp/
+
+# uploads (optional)
+uploads/
+
+# editor files
+.vscode/
+.idea/
+
+# misc
+.DS_Store
